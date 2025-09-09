@@ -1,0 +1,7 @@
+# Cargo tiles created automatically when building
+/target
+Cargo.lock
+
+# IDE files
+/.idea
+/.vscode
